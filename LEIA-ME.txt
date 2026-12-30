@@ -1,0 +1,31 @@
+COMO ABRIR ESTE CLONE
+=====================
+
+1) Abrir direto
+   Dê dois cliques em index.html. Funciona para a maior parte das páginas.
+
+2) Abrir servindo a pasta (necessário para páginas modernas)
+   Esta página usa módulos JavaScript, então precisa deste passo para
+   funcionar por completo.
+   macOS   : dê dois cliques em abrir-site.command.
+             Se o macOS disser que não pode verificar o arquivo (ele faz isso
+             com todo script baixado da internet), use um destes caminhos:
+             - Ajustes do Sistema > Privacidade e Segurança > "Abrir Mesmo Assim"
+             - ou abra o Terminal, digite sh e um espaço, arraste o
+               abrir-site.command para a janela e aperte Enter.
+   Windows : dê dois cliques em abrir-site.bat
+   Linux   : sh abrir-site.command
+
+   Todos sobem um servidor local e abrem o navegador sozinhos, em
+   http://127.0.0.1:8000 (ou na próxima porta livre, se essa estiver em uso).
+   Para parar, feche a janela do terminal. Precisa ter Python 3 instalado.
+
+   Isso é necessário porque o navegador bloqueia módulos JavaScript, fetch() e
+   workers quando a página vem de um caminho de arquivo (file://). Servida por
+   HTTP, mesmo local, a página roda igual ao site original.
+
+3) Publicar
+   Suba o conteúdo desta pasta para qualquer hospedagem. Os arquivos abrir-site.*
+   e este LEIA-ME.txt podem ser apagados: servem só para uso local.
+
+Todos os arquivos baixados estão em assets/.
